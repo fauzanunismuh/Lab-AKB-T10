@@ -13,7 +13,7 @@ export default function HomeScreen() {
   return (
     <View style={styles.container}>
       <Text style={styles.header}>
-        Daftar Mahasiswa Infromatika Angkatan 2022
+        Daftar Mahasiswa Informatika Angkatan 2022
       </Text>
 
       <FlatList
